@@ -1,0 +1,9 @@
+html,body{height:var(--usable,100%);overscroll-behavior:none}
+body{position:relative;top:var(--topInset,0px)}
+input,textarea{font-size:max(16px,1rem);user-select:text;-webkit-user-select:text}
+#side{bottom:calc(100% - var(--usable,100%) - var(--topInset,0px) + 9px);top:calc(var(--topInset,0px) + 9px)}
+#dialog{max-height:calc(var(--usable,100%) - 20px);bottom:calc(100% - var(--usable,100%) - var(--topInset,0px) + 9px)}
+.familyLayer{top:var(--topInset,0px);height:var(--usable,100%)}
+@media(min-width:620px){#dialog{bottom:auto;top:calc(var(--topInset,0px) + var(--usable,100%)/2)}}
+#root,.easyHome,.familySheet{-webkit-touch-callout:none}
+.reply,.user,.easyMain{-webkit-touch-callout:default}

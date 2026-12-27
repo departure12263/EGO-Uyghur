@@ -1,0 +1,53 @@
+EGO 非商业使用许可
+EGO Noncommercial License
+
+本许可适用于 EGO 项目中由授权人享有权利并有权许可的原创代码、
+文档和其他原创材料，以下统称“本作品”。
+
+授权人允许任何人仅为非商业目的，在全球范围内免费使用、运行、
+复制、研究、修改、翻译、合并、编译、二次开发、展示、发布和
+分发本作品的全部或部分，包括原版、修改版和编译后的版本。
+可自行选择是否公开修改部分的源代码。
+
+禁止将本作品或其任何部分用于商业目的。商业目的包括谋取商业
+利益或金钱报酬，例如出售软件、收取订阅费、通过广告变现、
+提供收费托管服务，或将其集成到商业产品或服务中。
+即使免费提供给最终用户，商业用途也不在授权范围内。
+修改、改名、重新打包或再分发均不会解除本作品的非商业限制。
+本许可不授予任何人向他人授予本作品商业使用权的权限。
+
+本许可不改变第三方材料的权利和许可条件。模型、字体、运行库、
+第三方源代码和其他第三方内容分别遵循其自身许可。
+详情请参阅 THIRD_PARTY.md。
+
+本作品按现状提供。在适用法律允许的范围内，授权人不提供任何
+担保，也不对因使用本作品而产生的损失承担责任。
+中英文有歧义时，以中文为准。
+
+---
+
+This license covers the original code, documentation and other original
+materials in EGO that the licensor has the right to license (the Work).
+
+Anyone may use, run, copy, study, modify, translate, combine, compile,
+adapt, display, publish and distribute all or part of the Work worldwide,
+free of charge, solely for noncommercial purposes. This includes original,
+modified and compiled versions. You may decide whether to publish the
+source code of your modifications.
+
+Commercial use of the Work or any part of it is prohibited. Commercial
+purposes include seeking commercial advantage or monetary compensation,
+such as selling software, charging subscriptions, monetizing through ads,
+providing paid hosting, or integrating the Work into commercial products
+or services. Providing free access to end users does not authorize
+commercial use. Modification, renaming, repackaging or redistribution
+does not remove the noncommercial restriction on the Work. This license
+does not authorize anyone to grant commercial rights to the Work.
+
+Third-party materials remain subject to their own licenses, including
+models, fonts, runtimes, third-party code and other components.
+See THIRD_PARTY.md.
+
+The Work is provided as is. To the extent permitted by applicable law,
+the licensor makes no warranties and is not liable for losses arising
+from use of the Work. The Chinese text prevails in case of ambiguity.

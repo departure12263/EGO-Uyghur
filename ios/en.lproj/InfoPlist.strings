@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "EGO recognizes Uyghur on this iPhone for voice conversations, dictation, and foreground wake-word detection.";
+"NSPhotoLibraryUsageDescription" = "Select a photo to ask a question.";
+"NSCameraUsageDescription" = "Take a photo to ask a question.";
+"用维语对话" = "Voice chat";

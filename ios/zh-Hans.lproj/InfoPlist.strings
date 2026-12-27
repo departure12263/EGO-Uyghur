@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "EGO 使用麦克风在本机识别维语，用于语音对话、听写和前台唤醒。";
+"NSPhotoLibraryUsageDescription" = "仅在你选择图片作为提问附件时使用。";
+"NSCameraUsageDescription" = "仅在你选择拍摄图片提问时使用相机。";
+"用维语对话" = "用维语对话";

@@ -1,0 +1,312 @@
+{
+  "archive": "EGO-2.0-offline-assets.zip",
+  "sha256": "bb7dd788fc1112324cdbdd2bde8e94cd0cc31812f8ef2db5ddf6e340087c368e",
+  "files": {
+    "android/models/clear.onnx": {
+      "targets": [
+        "android/models/clear.onnx",
+        "ios/models/clear.onnx"
+      ],
+      "bytes": 114246348,
+      "sha256": "b4b2bf265084c8486e9bca2c510020a0d3d018c413bfba22707b28f2df8a7fa5"
+    },
+    "android/app/assets/ego.bin": {
+      "targets": [
+        "android/app/assets/ego.bin",
+        "ios/models/ego.bin"
+      ],
+      "bytes": 23420,
+      "sha256": "87d40e176a3a85dd244cda494d47d5d97499d72784e40b9be564f43d0e37105b"
+    },
+    "android/models/listen.onnx": {
+      "targets": [
+        "android/models/listen.onnx",
+        "ios/models/listen.onnx"
+      ],
+      "bytes": 356125057,
+      "sha256": "494ff62c581a61de8a58beda34c5ff6d83a4331a384696c66fee129ba1c47163"
+    },
+    "android/models/warm.onnx": {
+      "targets": [
+        "android/models/warm.onnx",
+        "ios/models/warm.onnx"
+      ],
+      "bytes": 114246348,
+      "sha256": "97e6807b01dacdcf6a7f8d4981d8785953506b9b56e0c29a61d1babbfd5226b3"
+    },
+    "android/app/assets/words.bin": {
+      "targets": [
+        "android/app/assets/words.bin",
+        "ios/models/words.bin"
+      ],
+      "bytes": 1732040,
+      "sha256": "b6945f3a4107e0f6326139574211fd561a62bbe31f95c82a88214a981eda23a1"
+    },
+    "android/app/assets/clear.raw": {
+      "targets": [
+        "android/app/assets/clear.raw"
+      ],
+      "bytes": 75146,
+      "sha256": "4253839bb250683089dcd075a707009a297553adb226d5dc78b27ece2e34d23e"
+    },
+    "android/app/assets/warm.raw": {
+      "targets": [
+        "android/app/assets/warm.raw"
+      ],
+      "bytes": 56804,
+      "sha256": "d6835ea904f86c2823e058bb339337bb904ed643db47a3125afdf33488615d39"
+    },
+    "android/app/assets/prompts/clear_account.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_account.raw"
+      ],
+      "bytes": 134818,
+      "sha256": "0b4e70e6b00bd08bf1a2af480403ea814db585fc0803f55275b252222de438ef"
+    },
+    "android/app/assets/prompts/clear_funds.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_funds.raw"
+      ],
+      "bytes": 140092,
+      "sha256": "60b8389160d7b401a6d5c5a06c6389dba53413ad299d86389fbaeb794f381e2e"
+    },
+    "android/app/assets/prompts/clear_later.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_later.raw"
+      ],
+      "bytes": 123674,
+      "sha256": "e086f61b5117d41d4448b32546f455913af754b7245521201dbe85151186a6a3"
+    },
+    "android/app/assets/prompts/clear_microphone.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_microphone.raw"
+      ],
+      "bytes": 133212,
+      "sha256": "92fa3337bdf0420086ade2ac4463d1ff3964c0df738128726674b1662e3ee022"
+    },
+    "android/app/assets/prompts/clear_model.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_model.raw"
+      ],
+      "bytes": 138374,
+      "sha256": "ba689de09ea3a7091eb057fb4ac215affb6df527e9e0e55ce9508a3e07bb6058"
+    },
+    "android/app/assets/prompts/clear_network.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_network.raw"
+      ],
+      "bytes": 141528,
+      "sha256": "b4407890f6c3297d5247d060b819d734b9b73a6401ce8e0ca9deb165ef6ef104"
+    },
+    "android/app/assets/prompts/clear_preview.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_preview.raw"
+      ],
+      "bytes": 170190,
+      "sha256": "6ee8b7c1422d3d27457ba945cbdaa705bea6fb3d1d7a635862f984a77f125df5"
+    },
+    "android/app/assets/prompts/clear_sample.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_sample.raw"
+      ],
+      "bytes": 33298,
+      "sha256": "00a71da9272d509f1b5ffadefbb3f3a5175263f5ed1060e538ce811395279f81"
+    },
+    "android/app/assets/prompts/clear_unclear.raw": {
+      "targets": [
+        "android/app/assets/prompts/clear_unclear.raw"
+      ],
+      "bytes": 163768,
+      "sha256": "6609434571ea23b8921dcf9fadd17358281c66ac0fe5491a5b35badf0852a774"
+    },
+    "android/app/assets/prompts/warm_account.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_account.raw"
+      ],
+      "bytes": 145310,
+      "sha256": "1f20ac830cb22cbc08218a55ca04ee0900851aca197d06812e091390eccfaa32"
+    },
+    "android/app/assets/prompts/warm_funds.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_funds.raw"
+      ],
+      "bytes": 156262,
+      "sha256": "c336850ebac92cba281a0c52ad10ff543bbded28a4ae7b3ea478345f598c393f"
+    },
+    "android/app/assets/prompts/warm_later.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_later.raw"
+      ],
+      "bytes": 120654,
+      "sha256": "31deee7297448a0a610b1472cfa7f5c65cef5be63e8feda70fa835bd2c266581"
+    },
+    "android/app/assets/prompts/warm_microphone.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_microphone.raw"
+      ],
+      "bytes": 134226,
+      "sha256": "45ade6b9e7f9248f7405d78e7e58030077000ae104bb3ef6461d4b6196565470"
+    },
+    "android/app/assets/prompts/warm_model.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_model.raw"
+      ],
+      "bytes": 116154,
+      "sha256": "be0997a5718574da3eb8152c669079457ef9715e51bc9a05c990379dc73710d2"
+    },
+    "android/app/assets/prompts/warm_network.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_network.raw"
+      ],
+      "bytes": 132132,
+      "sha256": "5eafbda1c280a5565b6d56c23a202e75176f901ed974715df0d6092682edf747"
+    },
+    "android/app/assets/prompts/warm_preview.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_preview.raw"
+      ],
+      "bytes": 129930,
+      "sha256": "97ff894a4549a2921f7a295938578985ad1c7fabbe048f290f31c77438282750"
+    },
+    "android/app/assets/prompts/warm_sample.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_sample.raw"
+      ],
+      "bytes": 36796,
+      "sha256": "e2676448b573d65dfcf4158fd2a2ee6efc5871c427613cc72b2a527c0a254ef7"
+    },
+    "android/app/assets/prompts/warm_unclear.raw": {
+      "targets": [
+        "android/app/assets/prompts/warm_unclear.raw"
+      ],
+      "bytes": 144234,
+      "sha256": "8b56621d43e8bd27bf63a49a2a50454a3611515a0292a0d40ef724920c9b3267"
+    },
+    "android/app/res/raw/clear_alarm0.wav": {
+      "targets": [
+        "android/app/res/raw/clear_alarm0.wav"
+      ],
+      "bytes": 80834,
+      "sha256": "2f3994fc920f0c377bef0dfd0b8ade35649c39c9f1e964dda267acf0a573ad88"
+    },
+    "android/app/res/raw/clear_alarm1.wav": {
+      "targets": [
+        "android/app/res/raw/clear_alarm1.wav"
+      ],
+      "bytes": 94426,
+      "sha256": "99dc86baf136af5c64a8e8ebb1cde7526040bd9a49c0e2cf6489f9fc70873aa1"
+    },
+    "android/app/res/raw/clear_alarm2.wav": {
+      "targets": [
+        "android/app/res/raw/clear_alarm2.wav"
+      ],
+      "bytes": 87088,
+      "sha256": "32351bbacee7b60a5bdef75ee4c52a7a2699900fe5b8674b6572d98ad8ae6f7e"
+    },
+    "android/app/res/raw/clear_alarm3.wav": {
+      "targets": [
+        "android/app/res/raw/clear_alarm3.wav"
+      ],
+      "bytes": 110458,
+      "sha256": "b1bfc0145a4c1ac91513a300d89fc43f0c095c2acbdf9e9a0b802ce6df9b190d"
+    },
+    "android/app/res/raw/warm_alarm0.wav": {
+      "targets": [
+        "android/app/res/raw/warm_alarm0.wav"
+      ],
+      "bytes": 81696,
+      "sha256": "476c3727d9ded16c63dce5b8ad874d1ad48fbfd6d682d93cc43f224a9cb8f31e"
+    },
+    "android/app/res/raw/warm_alarm1.wav": {
+      "targets": [
+        "android/app/res/raw/warm_alarm1.wav"
+      ],
+      "bytes": 96202,
+      "sha256": "9f90e56e1eb7f42067864c43a99a12868c42d9ece7e2b742e40c4cd0a10b875d"
+    },
+    "android/app/res/raw/warm_alarm2.wav": {
+      "targets": [
+        "android/app/res/raw/warm_alarm2.wav"
+      ],
+      "bytes": 90742,
+      "sha256": "c1f6a41872fd42de20d44c5ff6503f2177dce0b799c052129776131dbf4b49bf"
+    },
+    "android/app/res/raw/warm_alarm3.wav": {
+      "targets": [
+        "android/app/res/raw/warm_alarm3.wav"
+      ],
+      "bytes": 100930,
+      "sha256": "d9e170a5b457eb42943b51c706765c8a84ebb8dda5ff07ce628dc7c9501c3a68"
+    },
+    "android/ort/classes.jar": {
+      "targets": [
+        "android/ort/classes.jar"
+      ],
+      "bytes": 111127,
+      "sha256": "c21c4b520c66dda4c8d6e17e7a64f2b38314a83f8a29ecfa60900f876b758752"
+    },
+    "android/ort/jni/arm64-v8a/libonnxruntime.so": {
+      "targets": [
+        "android/ort/jni/arm64-v8a/libonnxruntime.so"
+      ],
+      "bytes": 19347616,
+      "sha256": "e40f09d07dc53726b8bfbf48a7907673b8f86718a057655a62790a39874a7302"
+    },
+    "android/ort/jni/arm64-v8a/libonnxruntime4j_jni.so": {
+      "targets": [
+        "android/ort/jni/arm64-v8a/libonnxruntime4j_jni.so"
+      ],
+      "bytes": 100648,
+      "sha256": "2cc3f16ab527959a81b572adebcfb71a25ea4b8547c9b92d705b423e9c822d39"
+    },
+    "android/ort/jni/armeabi-v7a/libonnxruntime.so": {
+      "targets": [
+        "android/ort/jni/armeabi-v7a/libonnxruntime.so"
+      ],
+      "bytes": 13992328,
+      "sha256": "57048b8d54896d16355ee367bfc129c5925468ae503b681b8d0cd49ceefa468e"
+    },
+    "android/ort/jni/armeabi-v7a/libonnxruntime4j_jni.so": {
+      "targets": [
+        "android/ort/jni/armeabi-v7a/libonnxruntime4j_jni.so"
+      ],
+      "bytes": 73680,
+      "sha256": "d977cebd40e780d1ece419c182e27610e74e04ad3f0244e9acef887f0ffb0247"
+    },
+    "android/ort/jni/x86/libonnxruntime.so": {
+      "targets": [
+        "android/ort/jni/x86/libonnxruntime.so"
+      ],
+      "bytes": 22761828,
+      "sha256": "213d91ebb0cfd511c18c0057c69145de0abc6bdc9c63429bf04dcdeaf3fd861a"
+    },
+    "android/ort/jni/x86/libonnxruntime4j_jni.so": {
+      "targets": [
+        "android/ort/jni/x86/libonnxruntime4j_jni.so"
+      ],
+      "bytes": 84700,
+      "sha256": "375c7e60e5f11ac35f38b24682baa8e82d63d104c9bb3868db388118901dc45f"
+    },
+    "android/ort/jni/x86_64/libonnxruntime.so": {
+      "targets": [
+        "android/ort/jni/x86_64/libonnxruntime.so"
+      ],
+      "bytes": 23181616,
+      "sha256": "972c17c056eaae946a415d9efdd8018b729639974df075e495f0092441478fb7"
+    },
+    "android/ort/jni/x86_64/libonnxruntime4j_jni.so": {
+      "targets": [
+        "android/ort/jni/x86_64/libonnxruntime4j_jni.so"
+      ],
+      "bytes": 90728,
+      "sha256": "b8d1b251b7d5606cf5caa7db9738353c08efc4090ac90ca2aaab449bc263a10b"
+    },
+    "ios/libonnxruntime.a": {
+      "targets": [
+        "ios/libonnxruntime.a"
+      ],
+      "bytes": 38589224,
+      "sha256": "33f05ea6c2e306021829b52e2bc71043f2cc54f97f45b4da7c69065e40e0e816"
+    }
+  }
+}

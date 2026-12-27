@@ -1,0 +1,42 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="top.dana.voice" android:versionCode="21" android:versionName="2.0.0-rc2">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+ <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+ <uses-permission android:name="android.permission.WAKE_LOCK"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <uses-permission android:name="android.permission.CALL_PHONE"/>
+ <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+ <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+ <uses-permission android:name="android.permission.VIBRATE"/>
+ <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+ <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+ <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+ <queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
+ <application android:label="EGO" android:allowBackup="false" android:usesCleartextTraffic="false" android:extractNativeLibs="true" android:icon="@drawable/mark" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:supportsRtl="true" android:hardwareAccelerated="true" android:largeHeap="true">
+  <activity android:name=".Main" android:launchMode="singleTask" android:exported="true" android:configChanges="uiMode|orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|keyboard" android:windowSoftInputMode="adjustResize">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <activity-alias android:name=".Talk" android:targetActivity=".Main" android:exported="false"/>
+  <activity-alias android:name=".Assistant" android:targetActivity=".Main" android:exported="true" android:permission="android.permission.BIND_VOICE_INTERACTION">
+   <intent-filter><action android:name="android.intent.action.ASSIST"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+  </activity-alias>
+  <receiver android:name=".TalkWidget" android:exported="false" android:label="EGO">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/talk_widget"/>
+  </receiver>
+  <receiver android:name=".Alerts" android:exported="false">
+   <intent-filter>
+    <action android:name="android.intent.action.BOOT_COMPLETED"/>
+    <action android:name="android.intent.action.USER_UNLOCKED"/>
+    <action android:name="android.intent.action.TIME_SET"/>
+    <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+    <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+    <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/>
+   </intent-filter>
+  </receiver>
+  <activity android:name=".Portal" android:exported="false" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden"/>
+  <service android:name=".Ear" android:exported="false" android:foregroundServiceType="microphone" android:stopWithTask="false"/>
+ </application>
+</manifest>

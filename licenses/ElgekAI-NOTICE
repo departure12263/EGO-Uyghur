@@ -1,0 +1,10 @@
+ElgekAI W2V-BERT 2.0 — Uyghur UAS
+
+This release is derived from facebook/w2v-bert-2.0 and uses the Hugging Face
+Transformers implementation. The upstream model is distributed under the MIT
+License. Public later-stage training sources include Mozilla Common Voice 22
+Uyghur and THUYG-20/OpenSLR SLR22. Dataset files are not redistributed here.
+
+The included language-model binary and unigram list are provided for Uyghur ASR
+decoding and comparison. Users remain responsible for lawful use of models,
+datasets, recordings, and generated transcripts.
